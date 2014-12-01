@@ -1,0 +1,22 @@
+====================================================
+The Pothos audio support project
+====================================================
+
+-----------------------------
+Features
+-----------------------------
+
+* Cross-platform with `Port Audio`_
+* Integration with system info panel
+* Configurable data formats and sample rate
+* Supports interleaved and multi-channel modes
+
+.. _`Port Audio`: http://www.portaudio.com/
+
+-----------------------------
+Links
+-----------------------------
+
+* See the README: https://github.com/pothosware/pothos-audio/blob/master/README.md
+* Browse the code: https://github.com/pothosware/pothos-audio
+* View the issues: https://github.com/pothosware/pothos-audio/issues
