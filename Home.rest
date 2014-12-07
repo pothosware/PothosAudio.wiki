@@ -2,6 +2,8 @@
 The Pothos audio support project
 ====================================================
 
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-audio/images/screenshot0.png
+
 -----------------------------
 Features
 -----------------------------
