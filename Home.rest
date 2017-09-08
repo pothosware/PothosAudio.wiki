@@ -6,11 +6,11 @@ The Pothos audio toolkit is a component of the `Pothos data-flow framework`_.
 The toolkit contains interface blocks to interact with raw streams from the PC's audio devices.
 
 * Browse the code: https://github.com/pothosware/pothos-audio
-* Open issues: https://github.com/pothosware/pothos-audio/issues
+* Open issues: https://github.com/pothosware/PothosAudio/issues
 
-.. _`Pothos data-flow framework`: https://github.com/pothosware/pothos/wiki
+.. _`Pothos data-flow framework`: https://github.com/pothosware/PothosCore/wiki
 
-.. image:: https://raw.githubusercontent.com/wiki/pothosware/pothos-audio/images/screenshot0.png
+.. image:: https://raw.githubusercontent.com/wiki/pothosware/PothosAudio/images/screenshot0.png
 
 -----------------------------
 Features
@@ -27,6 +27,6 @@ Features
 Links
 -----------------------------
 
-* See the README: https://github.com/pothosware/pothos-audio/blob/master/README.md
+* See the README: https://github.com/pothosware/PothosAudio/blob/master/README.md
 * Browse the code: https://github.com/pothosware/pothos-audio
-* View the issues: https://github.com/pothosware/pothos-audio/issues
+* View the issues: https://github.com/pothosware/PothosAudio/issues
